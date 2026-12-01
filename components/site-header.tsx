@@ -6,10 +6,8 @@ import posthog from "posthog-js";
 import { ThemeToggle } from "./theme-toggle";
 
 const nav = [
-  { label: "Projects", href: "/projects" },
   { label: "Reforge", href: "/#reforge" },
-  { label: "Demos", href: "/#demos" },
-  { label: "Contact", href: "/#contact" },
+  { label: "Projects", href: "/projects" },
 ];
 
 export function SiteHeader() {
@@ -31,7 +29,7 @@ export function SiteHeader() {
             {nav.map((item) => {
               const active = item.href === pathname;
               return (
-                <li key={item.href} className={item.label === "Demos" || item.label === "Contact" ? "hidden sm:block" : undefined}>
+                <li key={item.href}>
                   <Link
                     href={item.href}
                     aria-current={active ? "page" : undefined}

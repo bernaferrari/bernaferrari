@@ -130,8 +130,32 @@ export const features: Feature[] = [
   },
 ];
 
-/** The smaller cards on the home page. */
+export const links = {
+  demos: "https://bernaferrari.github.io/",
+  reforge: "https://kotlin-reforge.vercel.app/",
+  email: "bernaferrari2@gmail.com",
+  github: "https://github.com/bernaferrari",
+  linkedin: "https://www.linkedin.com/in/bernaferrari",
+  x: "https://twitter.com/bernaferrari",
+  scholar: "https://scholar.google.com/citations?user=sJaFHJIAAAAJ&hl=en",
+};
+
+/** Project previews in the directory. */
 export const highlights: Project[] = [
+  {
+    name: "Tone Desk",
+    summary: "Pick a seed color and see how a Material theme changes across screens.",
+    url: `${links.demos}tone-desk/`,
+    note: "Web",
+    image: { src: toneDeskImage.src, alt: "Tone Desk previewing a yellow theme on two phones" },
+  },
+  {
+    name: "Cash Balancer",
+    summary: "Adjust your target allocations and see how much to move between assets.",
+    url: `${links.demos}CashBalancer/`,
+    note: "Web",
+    image: { src: cashBalancerImage.src, alt: "Cash Balancer comparing current and target allocations" },
+  },
   {
     name: "EmojiSlider",
     summary: "An Android slider full of emoji, made to be customized.",
@@ -200,13 +224,6 @@ export const others: Project[] = [
     icon: { src: "/icons/kmpwright.png" },
   },
   {
-    name: "CashBalancer",
-    summary: "Balance money across assets and accounts.",
-    url: "https://bernaferrari.github.io/CashBalancer/",
-    note: "88 ★",
-    icon: { src: "/icons/cashbalancer.png" },
-  },
-  {
     name: "RandomColorScheme",
     summary: "Try different Flutter color schemes without the pain.",
     url: "https://bernaferrari.github.io/RandomColorScheme/",
@@ -244,39 +261,5 @@ export const others: Project[] = [
     summary: "A modern Kotlin port of java-diff-utils.",
     url: "https://github.com/bernaferrari/fast-kotlin-diff-utils",
     note: "Library",
-  },
-];
-
-export const links = {
-  demos: "https://bernaferrari.github.io/",
-  reforge: "https://kotlin-reforge.vercel.app/",
-  email: "bernaferrari2@gmail.com",
-  github: "https://github.com/bernaferrari",
-  linkedin: "https://www.linkedin.com/in/bernaferrari",
-  x: "https://twitter.com/bernaferrari",
-  scholar: "https://scholar.google.com/citations?user=sJaFHJIAAAAJ&hl=en",
-};
-
-export const demos: Project[] = [
-  {
-    name: "Tone Desk",
-    summary: "Pick a seed color and see how a Material theme changes across screens.",
-    url: `${links.demos}tone-desk/`,
-    note: "",
-    image: { src: toneDeskImage.src, alt: "Tone Desk previewing a yellow theme on two phones" },
-  },
-  {
-    name: "Cash Balancer",
-    summary: "Adjust your target allocations and see how much to move between assets.",
-    url: `${links.demos}CashBalancer/`,
-    note: "",
-    image: { src: cashBalancerImage.src, alt: "Cash Balancer comparing current and target allocations" },
-  },
-  {
-    name: "Diagonal Wipe Icon",
-    summary: "Switch between icons and watch one shape wipe into the next.",
-    url: `${links.demos}diagonal-wipe-icon/`,
-    note: "",
-    image: { src: diagonalWipeIconImage.src, alt: "A sequence of icons with diagonal transitions", contain: true, background: "#fcf3f2" },
   },
 ];
