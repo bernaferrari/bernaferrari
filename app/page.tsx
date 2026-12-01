@@ -1,6 +1,4 @@
-import Image from "next/image";
 import { Instrument_Serif } from "next/font/google";
-import saoPaulo from "@/public/photos/sao-paulo-from-congonhas.webp";
 import Link from "next/link";
 import { Arrow, FeatureCard, SectionHeading } from "@/components/work";
 import { features, links } from "@/lib/work";
@@ -14,20 +12,14 @@ const textLink = "inline-flex min-h-11 items-center gap-1.5 text-sm font-medium 
 export default function HomePage() {
   return (
     <div className="mx-auto max-w-6xl px-6">
-      <header className="grid grid-cols-[1fr_6.25rem] items-center gap-x-4 gap-y-4 py-9 sm:grid-cols-[1fr_12rem] sm:gap-x-10 sm:py-14 lg:grid-cols-[1fr_16rem]">
-        <h1 className={`${signature.className} col-span-2 text-[clamp(3.3rem,8.4vw,7rem)] leading-[.95] tracking-[-.035em] sm:col-span-1 sm:self-end`}>
-          Bernardo <em className="text-[#245944] dark:text-[#a8d6b8]">Ferrari</em>
+      <header className="py-10 sm:py-14">
+        <h1 className={`${signature.className} max-w-[23ch] text-[clamp(3rem,6.8vw,6rem)] leading-[1.02] tracking-[-.03em]`}>
+          I make apps, and the <em className="text-[#245944] dark:text-[#a8d6b8]">tools</em> to build them.
         </h1>
-        <p className="max-w-[42ch] self-start text-base leading-relaxed text-muted sm:col-start-1 sm:row-start-2 sm:text-xl">
-          I build software in Curitiba, Brazil. I make a Figma plugin that writes code
+        <p className="mt-5 max-w-[57ch] text-base leading-relaxed text-muted sm:text-lg">
+          I’m Bernardo, a software engineer in Curitiba, Brazil. I make a Figma plugin that writes code
           and a calculator that hides a sine function under the 7 key.
         </p>
-        <figure className="rotate-2 bg-[#fffaf0] p-1.5 pb-2 text-[#3b423b] shadow-[0_2px_9px_#0002] sm:col-start-2 sm:row-span-2 sm:row-start-1 sm:mr-3 sm:p-2.5">
-          <Image src={saoPaulo} alt="São Paulo’s apartment towers seen from the air" sizes="(max-width: 639px) 96px, 240px" preload className="aspect-[5/4] w-full object-cover object-[50%_60%]" />
-          <figcaption className="mt-1.5 text-center font-mono text-[10px] leading-tight sm:my-1.5 sm:text-xs">
-            <a href="https://unsplash.com/photos/Y1WJpNoe7IM" className="hover:underline">My window seat · São Paulo</a>
-          </figcaption>
-        </figure>
       </header>
 
       <section id="reforge" aria-labelledby="reforge-title" className="scroll-mt-20 border-t border-border pt-7 pb-14 sm:pb-20">
