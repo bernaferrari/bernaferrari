@@ -1,3 +1,6 @@
+import calculaKeypadImage from "@/public/work/calcula-keypad.webp";
+import wordkeepComparisonImage from "@/public/work/wordkeep-comparison.webp";
+
 import Image from "next/image";
 import Link from "next/link";
 import { Arrow, FeatureCard, ProjectTiles, SectionHeading } from "@/components/work";
@@ -33,7 +36,7 @@ export default function HomePage() {
             </a>
           </figcaption>
           <div className="relative mx-auto mt-1 aspect-[1.08] w-[78%] max-w-[22rem]">
-            <Image src="/work/calcula-keypad.webp" alt="Calcula’s 7 key lifted above the keypad, revealing its sine function" width={720} height={890} preload sizes="(max-width: 767px) 80vw, 384px" className="absolute top-0 w-full drop-shadow-[0_8px_14px_rgba(78,54,14,0.22)]" />
+            <Image src={calculaKeypadImage} alt="Calcula’s 7 key lifted above the keypad, revealing its sine function" width={720} height={890} preload sizes="(max-width: 767px) 80vw, 384px" className="absolute top-0 w-full drop-shadow-[0_8px_14px_rgba(78,54,14,0.22)]" />
           </div>
         </figure>
       </section>
@@ -47,7 +50,7 @@ export default function HomePage() {
           </p>
           <a href={links.reforge} className={`mt-4 ${textLink}`}>Explore all eight apps <Arrow /></a>
         </div>
-        <Image src="/work/wordkeep-comparison.webp" width={1090} height={1030} sizes="(max-width: 767px) 90vw, 520px"
+        <Image src={wordkeepComparisonImage} width={1090} height={1030} sizes="(max-width: 767px) 90vw, 520px"
           alt="A recipe in Markor’s dark text editor beside a travel checklist in Wordkeep’s redesigned editor"
           className="mx-auto w-full max-w-[27rem] rounded-xl" />
       </section>

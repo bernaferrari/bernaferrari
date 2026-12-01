@@ -4,6 +4,7 @@
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
     "start": "next start",
+    "images:sync": "node scripts/sync-project-images.mjs",
     "delete": "rm -rf app/n"
   },
   "dependencies": {
@@ -24,6 +25,7 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "postcss": "^8.5.32",
+    "sharp": "0.35.5",
     "tailwindcss": "^4.3.4",
     "typescript": "^7.0.2"
   },

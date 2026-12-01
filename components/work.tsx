@@ -1,5 +1,7 @@
 "use client";
 
+import rportDarkImage from "@/public/work/rport-dark.png";
+
 import Image from "next/image";
 import posthog from "posthog-js";
 import type { Feature, Project } from "@/lib/work";
@@ -70,7 +72,7 @@ function RportPreview() {
       </div>
       <div className="relative">
         <Image
-          src="/work/rport-dark.png"
+          src={rportDarkImage}
           alt="The smoothed curve that code draws, plotted by rport"
           fill
           sizes="300px"

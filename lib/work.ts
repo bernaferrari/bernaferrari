@@ -1,3 +1,17 @@
+import cashBalancerImage from "@/public/work/cash-balancer.webp";
+import changeDetectionImage from "@/public/work/changedetection.jpg";
+import diagonalWipeIconImage from "@/public/work/diagonal-wipe-icon.webp";
+import emojiSliderImage from "@/public/work/emojislider.png";
+import figmaToCodeImage from "@/public/work/figmatocode.png";
+import gradleWebImage from "@/public/work/gradle-web.jpg";
+import kotlinReforgeBeforeAfterImage from "@/public/work/kotlin-reforge-before-after.webp";
+import multiDiffImage from "@/public/work/multidiff.png";
+import pngSmithAppImage from "@/public/work/pngsmith-app.webp";
+import rportDarkImage from "@/public/work/rport-dark.png";
+import screenshotStudioBeforeAfterImage from "@/public/work/screenshot-studio-before-after.jpg";
+import sdkMonitorImage from "@/public/work/sdkmonitor.jpg";
+import toneDeskImage from "@/public/work/tone-desk.webp";
+
 /** A project shown big, with a picture: the few that say the most about the work. */
 export interface Feature {
   name: string;
@@ -42,9 +56,9 @@ export const features: Feature[] = [
     url: "https://github.com/bernaferrari/FigmaToCode",
     meta: ["Figma plugin", "2M+ users", "5.2k stars"],
     image: {
-      src: "/work/figmatocode.png",
-      width: 1672,
-      height: 941,
+      src: figmaToCodeImage.src,
+      width: figmaToCodeImage.width,
+      height: figmaToCodeImage.height,
       alt: "A Figma dashboard design flowing into Tailwind, HTML, Flutter, React and SwiftUI code",
     },
   },
@@ -55,9 +69,9 @@ export const features: Feature[] = [
     url: "https://kotlin-reforge.vercel.app",
     meta: ["Android", "Kotlin Multiplatform", "8 apps"],
     image: {
-      src: "/work/kotlin-reforge-before-after.webp",
-      width: 2400,
-      height: 1260,
+      src: kotlinReforgeBeforeAfterImage.src,
+      width: kotlinReforgeBeforeAfterImage.width,
+      height: kotlinReforgeBeforeAfterImage.height,
       alt: "Rethink's home and app list beside the same screens redesigned as Keepout",
     },
   },
@@ -68,9 +82,9 @@ export const features: Feature[] = [
     url: "https://github.com/bernaferrari/screenshot-studio",
     meta: ["TypeScript", "Built for AI agents"],
     image: {
-      src: "/work/screenshot-studio-before-after.jpg",
-      width: 2400,
-      height: 1420,
+      src: screenshotStudioBeforeAfterImage.src,
+      width: screenshotStudioBeforeAfterImage.width,
+      height: screenshotStudioBeforeAfterImage.height,
       alt: "Plain screenshots of Calcula made into a store-ready set, and the same set in German, Chinese and Japanese",
     },
   },
@@ -81,9 +95,9 @@ export const features: Feature[] = [
     url: "https://gradle-kotlin-converter.vercel.app",
     meta: ["Web", "TypeScript", "943 stars"],
     image: {
-      src: "/work/gradle-web.jpg",
-      width: 2476,
-      height: 2056,
+      src: gradleWebImage.src,
+      width: gradleWebImage.width,
+      height: gradleWebImage.height,
       alt: "A Groovy build file on the left and its Kotlin DSL version on the right",
     },
   },
@@ -94,9 +108,9 @@ export const features: Feature[] = [
     url: "https://github.com/bernaferrari/PNGSmith",
     meta: ["macOS", "Swift"],
     image: {
-      src: "/work/pngsmith-app.webp",
-      width: 2160,
-      height: 1480,
+      src: pngSmithAppImage.src,
+      width: pngSmithAppImage.width,
+      height: pngSmithAppImage.height,
       alt: "PNGSmith reducing an image to 39 colors, 84% smaller",
     },
   },
@@ -107,9 +121,9 @@ export const features: Feature[] = [
     url: "https://github.com/bernaferrari/R-rust",
     meta: ["Rust", "Language runtime"],
     image: {
-      src: "/work/rport-dark.png",
-      width: 800,
-      height: 600,
+      src: rportDarkImage.src,
+      width: rportDarkImage.width,
+      height: rportDarkImage.height,
       alt: "A smoothed curve through noisy points, plotted by R code running on rport",
     },
     preview: "rport",
@@ -123,7 +137,7 @@ export const highlights: Project[] = [
     summary: "An Android slider full of emoji, made to be customized.",
     url: "https://github.com/bernaferrari/EmojiSlider",
     note: "617 ★",
-    image: { src: "/work/emojislider.png", alt: "A slider whose thumb is a heart-eyes emoji" },
+    image: { src: emojiSliderImage.src, alt: "A slider whose thumb is a heart-eyes emoji" },
   },
   {
     name: "ChangeDetection",
@@ -131,7 +145,7 @@ export const highlights: Project[] = [
     url: "https://github.com/bernaferrari/ChangeDetection",
     note: "746 ★",
     image: {
-      src: "/work/changedetection.jpg",
+      src: changeDetectionImage.src,
       alt: "ChangeDetection highlighting what changed on a watched page",
     },
   },
@@ -140,14 +154,14 @@ export const highlights: Project[] = [
     summary: "Compare several diff files side by side.",
     url: "https://multi-diff.vercel.app",
     note: "Web",
-    image: { src: "/work/multidiff.png", alt: "Three diffs lined up side by side" },
+    image: { src: multiDiffImage.src, alt: "Multi Diff comparing three color-coded versions of a patch" },
   },
   {
     name: "SDKMonitor",
     summary: "Shows which Android version each installed app targets.",
     url: "https://sdkmonitor.vercel.app",
     note: "301 ★",
-    image: { src: "/work/sdkmonitor.jpg", alt: "SDKMonitor listing installed apps and their target SDK" },
+    image: { src: sdkMonitorImage.src, alt: "SDKMonitor listing installed apps and their target SDK" },
   },
   {
     name: "Diagonal Wipe Icon",
@@ -155,7 +169,7 @@ export const highlights: Project[] = [
     url: "https://bernaferrari.github.io/diagonal-wipe-icon/",
     note: "Library",
     image: {
-      src: "/work/diagonal-wipe-icon.webp",
+      src: diagonalWipeIconImage.src,
       alt: "Icons switching with a diagonal wipe",
       contain: true,
       background: "#fcf3f2",
@@ -249,20 +263,20 @@ export const demos: Project[] = [
     summary: "Pick a seed color and see how a Material theme changes across screens.",
     url: `${links.demos}tone-desk/`,
     note: "",
-    image: { src: "/work/tone-desk.webp", alt: "Tone Desk previewing a yellow theme on two phones" },
+    image: { src: toneDeskImage.src, alt: "Tone Desk previewing a yellow theme on two phones" },
   },
   {
     name: "Cash Balancer",
     summary: "Adjust your target allocations and see how much to move between assets.",
     url: `${links.demos}CashBalancer/`,
     note: "",
-    image: { src: "/work/cash-balancer.webp", alt: "Cash Balancer comparing current and target allocations" },
+    image: { src: cashBalancerImage.src, alt: "Cash Balancer comparing current and target allocations" },
   },
   {
     name: "Diagonal Wipe Icon",
     summary: "Switch between icons and watch one shape wipe into the next.",
     url: `${links.demos}diagonal-wipe-icon/`,
     note: "",
-    image: { src: "/work/diagonal-wipe-icon.webp", alt: "A sequence of icons with diagonal transitions", contain: true, background: "#fcf3f2" },
+    image: { src: diagonalWipeIconImage.src, alt: "A sequence of icons with diagonal transitions", contain: true, background: "#fcf3f2" },
   },
 ];
