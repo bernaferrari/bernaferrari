@@ -4,7 +4,7 @@ const social = [
   { label: "GitHub", href: links.github },
   { label: "LinkedIn", href: links.linkedin },
   { label: "X", href: links.x },
-  { label: "Google Scholar", href: links.scholar },
+  { label: "Research", href: "/research" },
 ];
 
 export function SiteFooter() {
@@ -17,7 +17,8 @@ export function SiteFooter() {
             <li key={item.label}>
               <a
                 href={item.href}
-                target="_blank"
+                id={item.href === "/research" ? "research" : undefined}
+                target={item.href.startsWith("/") ? undefined : "_blank"}
                 rel="noopener noreferrer"
                 className="transition-colors hover:text-foreground"
               >

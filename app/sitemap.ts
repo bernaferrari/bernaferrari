@@ -6,7 +6,7 @@ const SITE_URL = "https://bernaferrari.com"; // Replace with your domain
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = [...getPosts(), ...getContributions()];
 
-  const routes = ["", "/blog", "/projects"].map((route) => ({
+  const routes = ["", "/blog", "/projects", "/research"].map((route) => ({
     url: `${SITE_URL}${route}`,
     lastModified: new Date().toISOString().split("T")[0],
   }));

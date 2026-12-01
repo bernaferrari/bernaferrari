@@ -7,7 +7,7 @@ import { ThemeToggle } from "./theme-toggle";
 
 const nav = [
   { label: "Projects", href: "/projects" },
-  { label: "Research", href: "/#research" },
+  { label: "Demos", href: "/#demos" },
   { label: "Contact", href: "/#contact" },
 ];
 

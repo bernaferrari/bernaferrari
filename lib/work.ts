@@ -161,17 +161,16 @@ export const highlights: Project[] = [
       background: "#fcf3f2",
     },
   },
-  {
-    name: "RegexLearner",
-    summary: "A journey through regular expressions. Swift Student Challenge winner.",
-    url: "https://github.com/bernaferrari/RegexLearner",
-    note: "WWDC20",
-    image: { src: "/work/regexlearner.png", alt: "Apple's WWDC20 Swift Student Challenge page" },
-  },
 ];
 
 /** Everything else worth a look, on /projects. */
 export const others: Project[] = [
+  {
+    name: "RegexLearner",
+    summary: "An introduction to regular expressions. Swift Student Challenge winner, 2020.",
+    url: "https://github.com/bernaferrari/RegexLearner",
+    note: "Swift",
+  },
   {
     name: "Color Studio",
     summary: "Build coherent, accessible color themes with the right colors.",
@@ -235,9 +234,35 @@ export const others: Project[] = [
 ];
 
 export const links = {
+  demos: "https://bernaferrari.github.io/",
+  reforge: "https://kotlin-reforge.vercel.app/",
   email: "bernaferrari2@gmail.com",
   github: "https://github.com/bernaferrari",
   linkedin: "https://www.linkedin.com/in/bernaferrari",
   x: "https://twitter.com/bernaferrari",
   scholar: "https://scholar.google.com/citations?user=sJaFHJIAAAAJ&hl=en",
 };
+
+export const demos: Project[] = [
+  {
+    name: "Tone Desk",
+    summary: "Pick a seed color and see how a Material theme changes across screens.",
+    url: `${links.demos}tone-desk/`,
+    note: "",
+    image: { src: "/work/tone-desk.webp", alt: "Tone Desk previewing a yellow theme on two phones" },
+  },
+  {
+    name: "Cash Balancer",
+    summary: "Adjust your target allocations and see how much to move between assets.",
+    url: `${links.demos}CashBalancer/`,
+    note: "",
+    image: { src: "/work/cash-balancer.webp", alt: "Cash Balancer comparing current and target allocations" },
+  },
+  {
+    name: "Diagonal Wipe Icon",
+    summary: "Switch between icons and watch one shape wipe into the next.",
+    url: `${links.demos}diagonal-wipe-icon/`,
+    note: "",
+    image: { src: "/work/diagonal-wipe-icon.webp", alt: "A sequence of icons with diagonal transitions", contain: true, background: "#fcf3f2" },
+  },
+];
