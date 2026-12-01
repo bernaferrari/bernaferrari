@@ -11,48 +11,53 @@ const textLink = "inline-flex min-h-11 items-center gap-1.5 text-sm font-medium 
 export default function HomePage() {
   return (
     <div className="mx-auto max-w-6xl px-6">
-      <section className="grid items-center gap-8 pt-8 pb-14 sm:pt-12 md:grid-cols-[1fr_1.05fr] md:gap-12 md:pb-20">
-        <div>
-          <h1 className="max-w-[12ch] text-[clamp(2.8rem,6vw,5rem)] leading-[1.02] font-medium tracking-[-0.055em]">
-            I make apps, and the tools to build them.
-          </h1>
-          <p className="mt-5 max-w-[39ch] text-lg leading-relaxed text-muted">
-            I’m Bernardo, a software engineer in Brazil. I rebuild open-source Android apps
-            and make tools for people who design and code.
-          </p>
-          <a href={links.demos} className={`mt-4 ${textLink}`}>
-            Browse my app demos <Arrow />
-          </a>
-        </div>
+      <header className="py-10 sm:py-16">
+        <h1 className="max-w-[20ch] text-[clamp(2.5rem,5vw,4.25rem)] leading-[1.06] font-medium tracking-[-0.05em]">
+          I make apps, and the tools to build them.
+        </h1>
+        <p className="mt-4 text-lg leading-relaxed text-muted">
+          I’m Bernardo, a software engineer in Brazil working on open-source apps and developer tools.
+        </p>
+      </header>
 
-        <figure className="relative isolate overflow-hidden rounded-2xl bg-[#ffe691] text-[#382c17]">
-          <figcaption className="relative z-10 flex items-center justify-between gap-4 px-5 pt-5 sm:px-8 sm:pt-7">
-            <div>
-              <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">Calcula</h2>
-              <p className="mt-1 text-sm">Flick the 7 key up for sine.</p>
-            </div>
-            <a href={`${links.demos}calcula/`} className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full bg-[#382c17] px-4 text-sm font-medium text-white hover:bg-[#514025] focus-visible:outline-[#382c17]">
-              Try Calcula <Arrow />
-            </a>
-          </figcaption>
-          <div className="relative mx-auto mt-1 aspect-[1.08] w-[78%] max-w-[22rem]">
-            <Image src={calculaKeypadImage} alt="Calcula’s 7 key lifted above the keypad, revealing its sine function" width={720} height={890} preload sizes="(max-width: 767px) 80vw, 384px" className="absolute top-0 w-full drop-shadow-[0_8px_14px_rgba(78,54,14,0.22)]" />
+      <section id="reforge" aria-labelledby="reforge-title" className="scroll-mt-20 border-t border-border pt-7 pb-14 sm:pb-20">
+        <div className="mb-5 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+          <div>
+            <h2 id="reforge-title" className="text-3xl font-medium tracking-tight">Kotlin Reforge</h2>
+            <p className="mt-2 max-w-prose leading-relaxed text-muted">
+              Open-source Android apps I’ve rebuilt in Kotlin, alongside a few I started from scratch.
+            </p>
           </div>
-        </figure>
-      </section>
-
-      <section aria-labelledby="reforge" className="grid items-center gap-6 border-t border-border py-10 md:grid-cols-[1fr_1.05fr] md:gap-12 md:py-16">
-        <div>
-          <h2 id="reforge" className="text-3xl font-medium tracking-tight sm:text-4xl">Kotlin Reforge</h2>
-          <p className="mt-4 max-w-[39ch] leading-relaxed text-muted">
-            Six Android apps rebuilt in Kotlin, plus two new ones. For Wordkeep, I redesigned
-            Markor’s Markdown editor around the same plain-text files.
-          </p>
-          <a href={links.reforge} className={`mt-4 ${textLink}`}>Explore all eight apps <Arrow /></a>
+          <a href={links.reforge} className={textLink}>Explore the collection <Arrow /></a>
         </div>
-        <Image src={wordkeepComparisonImage} width={1090} height={1030} sizes="(max-width: 767px) 90vw, 520px"
-          alt="A recipe in Markor’s dark text editor beside a travel checklist in Wordkeep’s redesigned editor"
-          className="mx-auto w-full max-w-[27rem] rounded-xl" />
+
+        <div className="grid gap-7 sm:grid-cols-2">
+          <article>
+            <div className="relative isolate aspect-[2/1] overflow-hidden rounded-xl bg-[#ffe691]">
+              <Image src={calculaKeypadImage} alt="Calcula’s 7 key lifted to reveal the sine shortcut" preload
+                sizes="(max-width: 639px) 76vw, 360px"
+                className="absolute top-[-28%] left-1/2 w-[68%] -translate-x-1/2 drop-shadow-[0_8px_14px_rgba(78,54,14,0.22)]" />
+            </div>
+            <h3 className="mt-3">
+              <a href={`${links.demos}calcula/`} className="inline-flex min-h-11 items-center gap-2 text-xl font-medium tracking-tight hover:underline">
+                Try Calcula <Arrow />
+              </a>
+            </h3>
+            <p className="text-sm leading-relaxed text-muted">A scientific calculator. Flick the 7 key up for sine.</p>
+          </article>
+          <article>
+            <div className="relative aspect-[2/1] overflow-hidden rounded-xl bg-[#f4ecdf]">
+              <Image src={wordkeepComparisonImage} alt="Markor’s Markdown editor beside the redesigned Wordkeep editor"
+                fill sizes="(max-width: 639px) 90vw, 520px" className="object-contain" />
+            </div>
+            <h3 className="mt-3">
+              <a href={`${links.demos}wordkeep/`} className="inline-flex min-h-11 items-center gap-2 text-xl font-medium tracking-tight hover:underline">
+                Try Wordkeep <Arrow />
+              </a>
+            </h3>
+            <p className="text-sm leading-relaxed text-muted">Markor’s Markdown notebook, redesigned around the same plain-text files.</p>
+          </article>
+        </div>
       </section>
 
       <section aria-labelledby="demos" className="pb-14 sm:pb-20">

@@ -65,9 +65,9 @@ export const features: Feature[] = [
   {
     name: "Kotlin Reforge",
     summary:
-      "Well-loved open-source Android apps, rewritten in Kotlin and redesigned screen by screen, with a before and after for every one.",
+      "A collection of open-source Kotlin apps, with side-by-side comparisons of the original and redesigned screens for each rebuild.",
     url: "https://kotlin-reforge.vercel.app",
-    meta: ["Android", "Kotlin Multiplatform", "8 apps"],
+    meta: ["Android", "Kotlin Multiplatform"],
     image: {
       src: kotlinReforgeBeforeAfterImage.src,
       width: kotlinReforgeBeforeAfterImage.width,
