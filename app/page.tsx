@@ -26,7 +26,7 @@ export default function HomePage() {
         <ReforgeShowcase demosUrl={links.demos} />
         <p id="demos" className="mt-4 scroll-mt-20 text-sm text-muted">
           <a href={links.demos} className={textLink} target="_blank" rel="noopener noreferrer">
-            Browse all my browser demos on GitHub Pages <Arrow />
+            More demos <Arrow />
           </a>
         </p>
       </section>

@@ -20,6 +20,10 @@ async function calculaKeypad(image) {
 
 // Each entry points to the publisher's artwork on its default branch.
 const images = [
+  ...["calcula", "wordkeep", "keepout", "quietguard", "changedetection", "sdkmonitor", "wifi-weakspot", "lumina"].map((slug) => [
+    "reforge-icons", `${slug}-icon.png`, from("kotlin-reforge", `public/${slug}/icon.png`),
+    (image) => image.resize({ width: 128, withoutEnlargement: true }).png().toBuffer(),
+  ]),
   ["multi-diff", "multidiff.png", from("multi-diff", "assets/header.png")],
   ["figma-to-code", "figmatocode.png", from("FigmaToCode", "assets/git_preview.png")],
   ["emoji-slider", "emojislider.png", from("EmojiSlider", "assets/header.png")],
@@ -73,7 +77,7 @@ async function getUpdate([name, file, url, render]) {
 const args = process.argv.slice(2);
 const names = args.filter((arg) => arg !== "--check");
 if (args.includes("--help")) {
-  console.log("pnpm images:sync [--check] [project ...]\nProjects:", images.map(([name]) => name).join(", "));
+  console.log("pnpm images:sync [--check] [project ...]\nProjects:", [...new Set(images.map(([name]) => name))].join(", "));
 } else {
   for (const name of names) {
     if (!images.some(([id]) => id === name)) throw new Error(`Unknown project: ${name}. See --help.`);
