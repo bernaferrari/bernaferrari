@@ -34,7 +34,7 @@ export function BlogHeader() {
       {/* Back navigation */}
       <div className="mb-8 pt-2">
         <Link
-          href="/"
+          href="/blog"
           className="group inline-flex items-center gap-2 text-sm text-muted hover:text-foreground transition-colors"
         >
           <svg
@@ -50,7 +50,7 @@ export function BlogHeader() {
               d="M15 19l-7-7 7-7"
             />
           </svg>
-          Home
+          All posts
         </Link>
       </div>
     </>

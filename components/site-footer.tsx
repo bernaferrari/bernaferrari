@@ -4,6 +4,7 @@ const social = [
   { label: "GitHub", href: links.github },
   { label: "LinkedIn", href: links.linkedin },
   { label: "X", href: links.x },
+  { label: "Writing", href: "/blog" },
   { label: "Research", href: "/research" },
 ];
 

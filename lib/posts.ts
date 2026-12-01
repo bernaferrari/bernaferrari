@@ -40,26 +40,6 @@ export const blogPosts: BlogPost[] = [
     category: "contribution",
     project: "java-diff-utils",
   },
-  {
-    title: "Adding HSLuv Color Space to Flutter",
-    description:
-      "How I contributed perceptually uniform color manipulation to the Flutter ecosystem.",
-    href: "/n/c2", // Replace with actual contribution post
-    date: "Nov 2024",
-    readTime: "5 min read",
-    category: "contribution",
-    project: "Flutter",
-  },
-  {
-    title: "Fixing Dark Mode Elevation in Material Components",
-    description:
-      "A journey through Material Design specs to fix surface overlay calculations.",
-    href: "/n/c3", // Replace with actual contribution post
-    date: "Oct 2024",
-    readTime: "6 min read",
-    category: "contribution",
-    project: "material-components-android",
-  },
 ];
 
 // Helper to filter posts by category
